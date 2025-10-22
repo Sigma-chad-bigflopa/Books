@@ -1,0 +1,73 @@
+.logotip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color:#0a64fa;
+  padding-top: 16px;
+  padding-right: 70px;
+  padding-bottom: 16px;
+  padding-left: 70px;
+  background-repeat: no-repeat;
+  width: 1920px;
+  height: 60px;
+  
+}
+
+.nomer {
+
+  position: static;
+  margin-right: 150px;
+  color: #FFFFFF;
+  font-family: Roboto;
+}
+
+.main {
+  height: calc(100vh - 66px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  border-radius: 15px;
+  background-color: Snow;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  margin: 30px;
+  width: 210px;
+}
+
+.size {
+  margin-top: 10px ;
+  margin-left: 15px;
+  width: 181px;
+  height: 274px;
+}
+
+.text1 {
+  font-family: Roboto;
+  text-align: center;
+  margin-bottom: 10px ;
+  margin-top: 10px ;
+}
+
+.text2 {
+  font-family: Roboto;
+  text-align: center;
+  margin-bottom: 10px ;
+  font-size: 14px;
+}
+
+.text3 {
+  font-family: Roboto;
+  margin-left: 56px;
+  margin-bottom: 10px ;
+  background-color:#0a64fa;
+  border:#0a64fa ;
+  color:#FFFFFF;
+  width: 100px;
+  height: 30px;
+  border-radius: 15px;
+
+}
+
+
